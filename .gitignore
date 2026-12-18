@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Rendered output
+*.mp4
+stills/
+
+# Local audio (bring your own)
+audio.mp3
+
+# Local vendored deps
+gpu/
